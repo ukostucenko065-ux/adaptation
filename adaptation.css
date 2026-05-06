@@ -1,0 +1,175 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+header {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-bottom: 4px solid #333;
+    padding: 25px;
+    text-align: center;
+}
+nav {
+    width: 20%;
+    float: left;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-right: 2px solid #333;
+    padding: 20px;
+    min-height: 1500px;
+    box-sizing: border-box;
+}
+main {
+    width: 58%;
+    float: left;
+    margin: 0 1%;
+    background-color: rgba(250, 250, 250, 0.98);
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+    padding: 25px;
+    box-sizing: border-box;
+}
+aside {
+    width: 20%;
+    float: left;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-left: 2px solid #333;
+    padding: 20px;
+    min-height: 1500px;
+    box-sizing: border-box;
+}
+article {
+    border-bottom: 2px solid #eee;
+    margin-bottom: 35px;
+    padding-bottom: 20px;
+}
+h2 {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 15px;
+    border-left: 5px solid #d32f2f;
+    margin-top: 0;
+}
+.main-banner {
+    width: 100%;
+    border: 1px solid #333;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.imgright {
+    float: right;
+    width: 300px;
+    margin: 10px 0 20px 20px;
+    border: 1px solid #333;
+    padding: 12px;
+    background: #fff;
+    text-align: center;
+}
+.imgright img {
+    width: 100%;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+mark {
+    background-color: #fff176;
+    padding: 2px 4px;
+    font-weight: bold;
+}
+blockquote {
+    font-style: italic;
+    border-left: 8px solid #d32f2f;
+    padding: 15px 25px;
+    background: #fdfdfd;
+    margin: 20px 0;
+    font-size: 1.1em;
+}
+abbr {
+    text-decoration: underline dotted #d32f2f;
+    cursor: help;
+}
+pre {
+    background: #2b2b2b;
+    color: #a9dc76;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-family: 'Consolas', 'Monaco', monospace;
+}
+address {
+    font-style: normal;
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    line-height: 2;
+}
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.button-container a {
+    text-decoration: none;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn-custom { border: 2px solid #000; color: #000; background: yellow; }
+.btn-glass { background: rgba(255,255,255,0.4); border: 1px solid #333; color: #333; }
+.btn-neon { border: 1px solid #ff0055; color: #ff0055; }
+.btn-retro { background: #27ae60; color: #fff; border-bottom: 4px solid #1e8449; }
+.button-89 { border: 2px solid #333; color: #333; }
+.btn-minimal { border-bottom: 2px solid #333; color: #333; }
+.fixed-back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #d32f2f;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 28px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+@media screen and (max-width: 1024px) {
+    nav, main, aside {
+        width: 100% !important; 
+        float: none !important;
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 15px !important;
+        border: none !important;
+        box-sizing: border-box;
+    }
+    img, iframe, video {
+        max-width: 100%;
+        height: auto;
+    }
+    .imgright {
+        float: none !important;
+        width: 100% !important;
+        margin: 10px 0 !important;
+    }
+    nav {
+        border-bottom: 2px solid #333 !important;
+    }
+}
